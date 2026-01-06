@@ -1,3 +1,3 @@
-module github.com/luizdepra/hugo-coder
+module github.com/jcooney/jayeffsee
 
 go 1.25.5
