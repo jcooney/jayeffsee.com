@@ -34,14 +34,8 @@ Mesh is about who owns data. Lakehouse is about where it lives. Contracts are ho
 
 ## Where we are today
 
-```text
-Sources
-  |-- Airbyte / DMS  -->  Redshift  <--  dbt + Dagster
-  |                          |
-  '-- S3 (Hive) <------------'  (queried through Redshift)
-```
+![Current architecture](/slides/img/today.svg) <!-- .element: style="max-height:420px; background:none; border:none; box-shadow:none" -->
 
-- A central team onboards each feed
 - Every new data set means learning an unfamiliar structure
 - Fine for tens of feeds. **Not for hundreds or thousands.**
 
@@ -83,6 +77,14 @@ An **open table format** for big data on object storage.
 
 Note: [1:30] Analogy: a library catalogue. The books (Parquet files) sit on shelves in S3; the catalogue (metadata) says which books make up the table right now. Change the catalogue entry and everyone sees the new version at once. Created at Netflix to fix the limits of Hive tables.
 
+--
+
+### Inside an Iceberg table
+
+![Iceberg table structure](/slides/img/iceberg-table.svg) <!-- .element: style="max-height:420px; background:none; border:none; box-shadow:none" -->
+
+Note: Optional deeper slide - skip it if you're short of time. Each write creates a new snapshot; readers always see a complete one.
+
 ---
 
 ## What that gives us
@@ -97,18 +99,7 @@ Note: [1:15] Tie each one back to the ownership story: (1) teams can change thei
 
 ## How a feed gets in (the target)
 
-```text
-Team writes contract (DBML)  -->  PR in contracts repo
-        |
-        v
-Terraform pattern (parameterised)
-        |
-        v
-Spark ETL job  -->  Iceberg table on S3  -->  Glue catalog (+ docs)
-        |
-        v
-Athena  /  MCP layer  /  local engines
-```
+![Target feed flow](/slides/img/feed-flow.svg) <!-- .element: style="max-height:420px; background:none; border:none; box-shadow:none" -->
 
 - The contract holds the schema, description and **cadence**
 - The same description is published to Glue

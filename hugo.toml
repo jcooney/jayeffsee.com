@@ -1,7 +1,7 @@
 baseurl = "https://www.jayeffsee.com"
 title = "jayeffsee"
 theme = "hugo-coder"
-languagecode = "en"
+locale = "en"
 defaultcontentlanguage = "en"
 
 [pagination]

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Slides on jayeffsee</title>
+    <link>http://localhost:1313/slides/</link>
+    <description>Recent content in Slides on jayeffsee</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 02 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/slides/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>From warehouse to data contracts</title>
+      <link>http://localhost:1313/slides/data-platform/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/slides/data-platform/</guid>
+      <description>&lt;h1 id=&#34;from-warehouse-to-data-contracts&#34;&gt;&#xA;  From warehouse to data contracts&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#from-warehouse-to-data-contracts&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;p&gt;A new approach to our data platform&lt;/p&gt;&#xA;&lt;p&gt;~10 minutes · then questions&lt;/p&gt;&#xA;&lt;p&gt;Note: [0:15] Set the frame. One idea for the whole talk: the way we get data in doesn&amp;rsquo;t scale with a central team, so we&amp;rsquo;re changing who does the work and giving them a pattern to follow.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;a-very-short-history&#34;&gt;&#xA;  A very short history&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#a-very-short-history&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;Data warehouse&lt;/strong&gt; - structured, central, trusted. But one team models everything, and every new source waits in their queue.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Data lake&lt;/strong&gt; - store anything, cheaply. But no schema, no transactions: the &amp;ldquo;data swamp&amp;rdquo;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Lakehouse&lt;/strong&gt; - open table formats (Iceberg, Delta, Hudi) bring warehouse guarantees to cheap lake storage.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Data mesh and data contracts&lt;/strong&gt; - owners publish their own data under an agreed contract.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;Note: [1:00] Each step fixed one problem and left another. The last one is about &lt;em&gt;who does the work&lt;/em&gt;, and that&amp;rsquo;s where this talk lands.&#xA;Dates if asked: Iceberg started at Netflix in 2017 (Apache top-level 2020). Data mesh article 2019. &amp;ldquo;Lakehouse&amp;rdquo; popularised 2020-21 (CIDR 2021 paper). Data contracts take shape from 2021; Open Data Contract Standard 2023.&#xA;Mesh is about who owns data. Lakehouse is about where it lives. Contracts are how owners agree on it. They&amp;rsquo;re complementary, not successive.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hello, slides</title>
+      <link>http://localhost:1313/slides/hello-slides/</link>
+      <pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/slides/hello-slides/</guid>
+      <description>&lt;h1 id=&#34;hello-slides&#34;&gt;&#xA;  Hello, slides&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#hello-slides&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;p&gt;Written in Markdown, served by Hugo&lt;/p&gt;&#xA;&lt;p&gt;Note: Speaker notes go after &lt;code&gt;Note:&lt;/code&gt;. Press &lt;code&gt;S&lt;/code&gt; to open the speaker view.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;how-it-works&#34;&gt;&#xA;  How it works&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#how-it-works&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Slides are separated by &lt;code&gt;---&lt;/code&gt; on its own line&lt;/li&gt;&#xA;&lt;li&gt;Press &lt;code&gt;F&lt;/code&gt; for fullscreen, &lt;code&gt;Esc&lt;/code&gt; for the overview&lt;/li&gt;&#xA;&lt;li&gt;Press &lt;code&gt;?&lt;/code&gt; to see all shortcuts&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&amp;ndash;&lt;/p&gt;&#xA;&lt;h3 id=&#34;vertical-slide&#34;&gt;&#xA;  Vertical slide&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#vertical-slide&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h3&gt;&#xA;&lt;p&gt;Separate with &lt;code&gt;--&lt;/code&gt; to nest slides below&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="Target flow: team writes a data contract, opens a pull request, Terraform pattern provisions a Spark ETL job writing Iceberg tables in S3 with Glue catalog, queried by Athena, MCP and local engines">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa5ce"/></marker></defs><style>text{font-family:"Source Sans Pro",Helvetica,Arial,sans-serif;fill:#e6e9f5}.b{fill:#1f2335;stroke:#7aa2f7;stroke-width:2;rx:10}.t{fill:#1f2335;stroke:#9ece6a;stroke-width:2;rx:10}.c{fill:#1f2335;stroke:#ff9e64;stroke-width:2;rx:10}.o{fill:#1f2335;stroke:#9aa5ce;stroke-width:2;rx:10}.n{font-size:20px;font-weight:600;text-anchor:middle}.s{font-size:15px;text-anchor:middle;fill:#9aa5ce}.l{stroke:#9aa5ce;stroke-width:2;fill:none;marker-end:url(#a)}</style>
+<rect class="b" x="10" y="90" width="130" height="80"/><text class="n" x="75" y="124">Data</text><text class="n" x="75" y="148">contract</text>
+<rect class="b" x="170" y="90" width="130" height="80"/><text class="n" x="235" y="124">Pull</text><text class="n" x="235" y="148">request</text>
+<rect class="t" x="330" y="90" width="130" height="80"/><text class="n" x="395" y="124">Terraform</text><text class="n" x="395" y="148">pattern</text>
+<rect class="t" x="490" y="90" width="130" height="80"/><text class="n" x="555" y="124">Spark ETL</text><text class="n" x="555" y="148">(Glue)</text>
+<rect class="t" x="650" y="90" width="130" height="80"/><text class="n" x="715" y="124">Iceberg</text><text class="n" x="715" y="148">+ catalog</text>
+<rect class="c" x="810" y="90" width="140" height="80"/><text class="n" x="880" y="124">Athena</text><text class="n" x="880" y="148">MCP · local</text>
+<path class="l" d="M140 130H168"/><path class="l" d="M300 130H328"/><path class="l" d="M460 130H488"/><path class="l" d="M620 130H648"/><path class="l" d="M780 130H808"/>
+<text class="s" x="75" y="200">DBML schema,</text><text class="s" x="75" y="220">docs, cadence</text>
+<text class="s" x="235" y="200">checks run</text><text class="s" x="235" y="220">in CI</text>
+<text class="s" x="395" y="200">repeatable</text><text class="s" x="395" y="220">plumbing</text>
+<text class="s" x="715" y="200">docs reach Glue</text>
+<rect class="b" x="250" y="258" width="14" height="14"/><text class="s" x="270" y="270" style="text-anchor:start">team owns</text>
+<rect class="t" x="390" y="258" width="14" height="14"/><text class="s" x="410" y="270" style="text-anchor:start">platform pattern</text>
+<rect class="c" x="570" y="258" width="14" height="14"/><text class="s" x="590" y="270" style="text-anchor:start">consumers choose</text>
+</svg>

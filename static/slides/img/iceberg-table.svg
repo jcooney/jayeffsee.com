@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="An Iceberg table: catalog points to a metadata file, which lists snapshots through manifest lists and manifests down to Parquet data files">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa5ce"/></marker></defs><style>text{font-family:"Source Sans Pro",Helvetica,Arial,sans-serif;fill:#e6e9f5}.b{fill:#1f2335;stroke:#7aa2f7;stroke-width:2;rx:10}.t{fill:#1f2335;stroke:#9ece6a;stroke-width:2;rx:10}.c{fill:#1f2335;stroke:#ff9e64;stroke-width:2;rx:10}.o{fill:#1f2335;stroke:#9aa5ce;stroke-width:2;rx:10}.n{font-size:20px;font-weight:600;text-anchor:middle}.s{font-size:15px;text-anchor:middle;fill:#9aa5ce}.l{stroke:#9aa5ce;stroke-width:2;fill:none;marker-end:url(#a)}</style>
+<rect class="t" x="0" y="80" width="140" height="80"/><text class="n" x="70" y="114">Catalog</text><text class="n" x="70" y="138">(Glue)</text>
+<rect class="b" x="190" y="80" width="140" height="80"/><text class="n" x="260" y="114">Metadata</text><text class="n" x="260" y="138">file</text>
+<rect class="b" x="380" y="80" width="140" height="80"/><text class="n" x="450" y="114">Manifest</text><text class="n" x="450" y="138">list</text>
+<rect class="b" x="570" y="80" width="140" height="80"/><text class="n" x="640" y="114">Manifest</text><text class="n" x="640" y="138">files</text>
+<rect class="c" x="760" y="80" width="140" height="80"/><text class="n" x="830" y="114">Parquet</text><text class="n" x="830" y="138">data files</text>
+<path class="l" d="M140 120H188"/><path class="l" d="M330 120H378"/><path class="l" d="M520 120H568"/><path class="l" d="M710 120H758"/>
+<text class="s" x="70" y="190">points to the</text><text class="s" x="70" y="210">current version</text>
+<text class="s" x="260" y="190">schema,</text><text class="s" x="260" y="210">snapshots</text>
+<text class="s" x="450" y="190">one per</text><text class="s" x="450" y="210">snapshot</text>
+<text class="s" x="640" y="190">which files,</text><text class="s" x="640" y="210">with statistics</text>
+<text class="s" x="830" y="190">the data,</text><text class="s" x="830" y="210">in S3</text>
+<text class="n" x="450" y="268" style="font-weight:400">A table is metadata that says which files make up the current snapshot.</text>
+</svg>
