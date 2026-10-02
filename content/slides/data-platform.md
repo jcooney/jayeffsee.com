@@ -2,7 +2,7 @@
 title: "From warehouse to data contracts"
 date: 2026-10-02
 description: "A 10-minute talk on moving to an Iceberg-based data platform with domain-owned data contracts."
-draft: true          # keep true until access is sorted out - drafts are never built
+draft: false
 noindex: true
 sitemap:
   disable: true
