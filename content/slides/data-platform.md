@@ -37,9 +37,11 @@ Mesh is about who owns data. Lakehouse is about where it lives. Contracts are ho
 ![Current architecture](/slides/img/today.svg) <!-- .element: style="max-height:420px; background:none; border:none; box-shadow:none" -->
 
 - Every new data set means learning an unfamiliar structure
+- Fixes happen **downstream**; the team that owns the data never hears about them
 - Fine for tens of feeds. **Not for hundreds or thousands.**
 
 Note: [1:00] Be honest about what works. The point isn't that it's broken; it's that the bottleneck is people, not technology. Don't claim the Hive tables are slow unless you have a number - we don't.
+The quality problem (from a fellow architect): when a different team owns a transformed copy of the data, there's usually no feedback to the team that produced the original. Ad hoc fixes and inconsistencies build up in the copy and get harder to maintain, instead of being fixed at the source.
 
 --
 
@@ -51,9 +53,24 @@ Note: Optional marker slide. One line: we're at the left, the next slide is the 
 
 ---
 
+## Why ownership matters
+
+**Without it**
+
+A copy owned by another team gets patched downstream. The source stays wrong.
+
+**With it**
+
+The owner sees how their data is used, and fixes it **once, at the source**.
+
+Note: [0:45] Contrast the two worlds in one breath each. Without ownership: a different team owns a transformed version, there's no feedback to the producer, ad hoc fixes and inconsistencies build up and get harder to maintain. With ownership and contracts: teams have context on how their data is consumed, so problems come back to the people who can fix them. Timing: this adds about 45 seconds. If you're over, cut the optional "You are here" and Iceberg-structure slides.
+
+---
+
 ## Where we want to be
 
 - Domain teams **own and publish** their data
+- Owners see how their data is used, so problems are fixed **at the source**
 - A **data contract** describes each feed: a reporting schema the team **stands behind**, not their internal model
 - A **shared pattern** turns a contract into an Iceberg table
 - Query with **Athena**; export Parquet for local tools
@@ -62,7 +79,7 @@ Note: Optional marker slide. One line: we're at the left, the next slide is the 
 - Existing reports keep running while this is built
 - **Still to build:** a reporting platform on top of the new data
 
-Note: [1:15] The key sentence: "You describe your data; the platform does the plumbing." No Redshift end date, and don't say it's going away: it stays for the medium term, may become a small part of the stack, and some legacy reports still depend on it. Airbyte and DMS ingestion is what's being replaced. Be clear that the reporting layer on top isn't built yet - the feeds come first.
+Note: [1:15] The key sentence: "You describe your data; the platform does the plumbing." The ownership point: teams then have context on how their data is consumed, which closes the feedback loop. No Redshift end date, and don't say it's going away: it stays for the medium term, may become a small part of the stack, and some legacy reports still depend on it. Airbyte and DMS ingestion is what's being replaced. Be clear that the reporting layer on top isn't built yet - the feeds come first.
 
 ---
 
