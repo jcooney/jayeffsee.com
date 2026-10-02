@@ -44,9 +44,3 @@ style = "github-dark"
   icon = "fa-brands fa-linkedin fa-2x"
   weight = 3
   url = "https://www.linkedin.com/in/jayeffsee/"
-
-# Navigation
-[[menu.main]]
-  name = "Slides"
-  url = "/slides/"
-  weight = 1
