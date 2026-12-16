@@ -31,3 +31,8 @@ go.work.sum
 # Editor/IDE
 .idea/
 .vscode/
+
+# Hugo build output and cache: Cloudflare and CI rebuild these on every run.
+/public/
+/resources/_gen/
+.hugo_build.lock
