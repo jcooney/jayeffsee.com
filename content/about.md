@@ -18,6 +18,18 @@ engineering.
 - AI-assisted development workflows
 - Technical leadership, design reviews and mentoring
 
+## Skills
+
+- **Languages:** Go, Java, SQL, Bash, Perl, JavaScript, TypeScript
+- **Frameworks and runtimes:** Spring Boot, Spring Framework, Dropwizard, Micronaut, GraalVM native images, AngularJS
+- **Cloud and infrastructure:** AWS, AWS ECS, AWS Lambda, AWS PrivateLink, Terraform, Docker, Kubernetes, Ansible, GitHub Actions, Cloudflare Workers, Cloud migration
+- **Architecture:** Distributed systems, Microservices, Event-driven architecture, CQRS, Event sourcing, Transactional outbox, REST APIs, SOAP integrations, BPM workflows
+- **Data:** PostgreSQL, Data migration, Data platforms, Apache Iceberg, Data contracts, AWS Glue
+- **Payments and regulated domains:** Stripe, Payments and idempotency, Financial reconciliation, Billing, Identity verification, Regulated environments, Mutual TLS
+- **Reliability and operations:** SLOs, Monitoring and alerting, Observability, Incident response, Production support, Scaling for high volume
+- **AI-assisted engineering:** Claude and Claude Code, Agentic coding tools, AI-assisted code review, AI-assisted refactoring, Rapid prototyping
+- **Leadership and ways of working:** Technical leadership, Mentoring, Design reviews, Pair programming, Hiring and onboarding, Backlog and delivery planning, Proofs of concept
+
 ## Experience
 
 **Tech Lead (Go / AWS), EV charging platform**, 2022 to 2026
