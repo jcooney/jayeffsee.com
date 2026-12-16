@@ -1,0 +1,31 @@
+name: Build
+
+# Runs the same build.sh that Cloudflare uses, so a Renovate bump to a pinned
+# tool version in build.sh is tested exactly as it will be deployed.
+on:
+  push:
+    branches: [main, "renovate/**"]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # build.sh unshallows anyway; theme/lastmod want history
+
+      - name: Build site
+        run: |
+          mkdir -p "$HOME/.local"
+          bash build.sh
+
+      - name: Smoke test output
+        run: |
+          test -s public/index.html
+          test -s public/slides/index.html
+          grep -q "<title>jayeffsee" public/index.html

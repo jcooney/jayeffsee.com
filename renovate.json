@@ -1,0 +1,89 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "timezone": "Europe/London",
+  "prConcurrentLimit": 3,
+  "labels": [
+    "dependencies"
+  ],
+  "customManagers": [
+    {
+      "description": "Hugo version pinned in build.sh",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/(^|/)build\\.sh$/"
+      ],
+      "matchStrings": [
+        "\\bHUGO_VERSION=(?<currentValue>[0-9][^\\s]*)"
+      ],
+      "depNameTemplate": "gohugoio/hugo",
+      "datasourceTemplate": "github-releases",
+      "extractVersionTemplate": "^v(?<version>.+)$"
+    },
+    {
+      "description": "Dart Sass version pinned in build.sh",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/(^|/)build\\.sh$/"
+      ],
+      "matchStrings": [
+        "\\bDART_SASS_VERSION=(?<currentValue>[0-9][^\\s]*)"
+      ],
+      "depNameTemplate": "sass/dart-sass",
+      "datasourceTemplate": "github-releases"
+    },
+    {
+      "description": "Go version pinned in build.sh",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/(^|/)build\\.sh$/"
+      ],
+      "matchStrings": [
+        "\\bGO_VERSION=(?<currentValue>[0-9][^\\s]*)"
+      ],
+      "depNameTemplate": "go",
+      "datasourceTemplate": "golang-version"
+    },
+    {
+      "description": "Node.js version pinned in build.sh",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/(^|/)build\\.sh$/"
+      ],
+      "matchStrings": [
+        "\\bNODE_VERSION=(?<currentValue>[0-9][^\\s]*)"
+      ],
+      "depNameTemplate": "node",
+      "datasourceTemplate": "node-version"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Automerge Dart Sass minor and patch once the Build check passes. Hugo, Go and Node stay manual because they can change how the site builds or renders.",
+      "matchPackageNames": [
+        "sass/dart-sass"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "automerge": true
+    },
+    {
+      "description": "Automerge GitHub Actions minor and patch",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "automerge": true
+    }
+  ],
+  "prCreation": "not-pending",
+  "platformAutomerge": false,
+  "automerge": false
+}
