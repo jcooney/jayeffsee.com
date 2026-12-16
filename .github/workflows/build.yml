@@ -29,3 +29,22 @@ jobs:
           test -s public/index.html
           test -s public/slides/index.html
           grep -q "<title>jayeffsee" public/index.html
+
+      # Dependency-update branches only: build main with its own pinned
+      # toolchain, then fail if the branch renders anything differently.
+      - name: Check out main to compare against
+        if: startsWith(github.head_ref || github.ref_name, 'renovate/')
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: base
+          fetch-depth: 0
+
+      - name: Compare rendered output with main
+        if: startsWith(github.head_ref || github.ref_name, 'renovate/')
+        run: |
+          mv public "$RUNNER_TEMP/head-public"
+          # build.sh installs tools into ~/.local and refuses to overwrite them
+          rm -rf "$HOME/.local/dart-sass" "$HOME/.local/go" "$HOME/.local/hugo" "$HOME"/.local/node-v*
+          (cd base && bash build.sh)
+          bash utils/compare-output.sh base/public "$RUNNER_TEMP/head-public"
