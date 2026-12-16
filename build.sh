@@ -11,7 +11,7 @@ main() {
   GO_VERSION=1.27.5
   HUGO_VERSION=0.167.0
 
-  export TZ=Europe/Oslo
+  export TZ=Europe/London
 
   # Install Dart Sass
   echo "Installing Dart Sass ${DART_SASS_VERSION}..."
