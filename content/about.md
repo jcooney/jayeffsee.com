@@ -27,7 +27,7 @@ engineering.
 - **Data:** PostgreSQL, Data migration, Data platforms, Apache Iceberg, Data contracts, AWS Glue
 - **Payments and regulated domains:** Stripe, Payments and idempotency, Financial reconciliation, Billing, Identity verification, Regulated environments, Mutual TLS
 - **Reliability and operations:** SLOs, Monitoring and alerting, Observability, Incident response, Production support, Scaling for high volume
-- **AI-assisted engineering:** Claude and Claude Code, Agentic coding tools, AI-assisted code review, AI-assisted refactoring, Rapid prototyping
+- **AI-assisted engineering:** Claude and Claude Code, Agentic coding tools, AI-assisted code review, AI-assisted refactoring, MCP server development, Rapid prototyping
 - **Leadership and ways of working:** Technical leadership, Mentoring, Design reviews, Pair programming, Hiring and onboarding, Backlog and delivery planning, Proofs of concept
 
 ## Experience
