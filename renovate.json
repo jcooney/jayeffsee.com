@@ -61,21 +61,7 @@
   ],
   "packageRules": [
     {
-      "description": "Automerge Dart Sass minor and patch once the Build check passes. Hugo, Go and Node stay manual because they can change how the site builds or renders.",
-      "matchPackageNames": [
-        "sass/dart-sass"
-      ],
-      "matchUpdateTypes": [
-        "minor",
-        "patch"
-      ],
-      "automerge": true
-    },
-    {
-      "description": "Automerge GitHub Actions minor and patch",
-      "matchManagers": [
-        "github-actions"
-      ],
+      "description": "Automerge minor and patch updates once the Build check passes. On renovate/** branches that check includes the rendered-output comparison with main, so an update that changes the site stops for review. Majors stay manual.",
       "matchUpdateTypes": [
         "minor",
         "patch"
