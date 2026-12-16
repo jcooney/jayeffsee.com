@@ -1,8 +1,11 @@
 baseurl = "https://www.jayeffsee.com"
-title = "jayeffsee"
+title = "Jay Cooney"
 theme = "hugo-coder"
 locale = "en"
 defaultcontentlanguage = "en"
+
+# No blog yet: skip the empty tag, category and series pages and the RSS feed.
+disableKinds = ["taxonomy", "term", "rss"]
 
 [pagination]
 pagerSize = 20
@@ -12,13 +15,12 @@ style = "github-dark"
 
 [params]
   author = "Jay Cooney"
-  info = "Software engineer: backend, cloud, distributed systems"
-  description = "Jay Cooney, software engineer"
-  keywords = "blog,developer,personal,resume,cv"
+  info = "Lead software engineer: Go, AWS and distributed systems"
+  description = "Jay Cooney, lead software engineer: Go, AWS and distributed systems"
+  keywords = "Jay Cooney,software engineer,tech lead,Go,Golang,AWS,distributed systems,cv"
 
   faviconSVG = "/img/favicon.svg"
-  favicon_32 = "/img/favicon-32x32.png"
-  favicon_16 = "/img/favicon-16x16.png"
+  touchicon = "/img/apple-touch-icon.png"
 
   since = 2019
 
@@ -27,17 +29,11 @@ style = "github-dark"
   colorScheme = "auto"
   hidecolorschemetoggle = false
 
-[taxonomies]
-  category = "categories"
-  series = "series"
-  tag = "tags"
-  author = "authors"
-
 # Menu
 [[menu.main]]
-  name = "About"
+  name = "Experience"
   weight = 1
-  url = "about/"
+  url = "experience/"
 
 # Social links
 [[params.social]]
@@ -50,3 +46,8 @@ style = "github-dark"
   icon = "fa-brands fa-linkedin fa-2x"
   weight = 3
   url = "https://www.linkedin.com/in/jayeffsee/"
+[[params.social]]
+  name = "Email"
+  icon = "fa-solid fa-envelope fa-2x"
+  weight = 4
+  url = "mailto:jay@fourbranches.dev"

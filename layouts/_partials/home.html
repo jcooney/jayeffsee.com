@@ -4,6 +4,10 @@
 
     {{ partialCached "home/author.html" . }}
 
+    {{ with .Content }}
+    <div class="intro">{{ . }}</div>
+    {{ end }}
+
     {{ partialCached "home/social.html" . }}
   </div>
 
