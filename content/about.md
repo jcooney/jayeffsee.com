@@ -1,9 +1,9 @@
 ---
 title: "About"
-description: "Jay Cooney, lead software engineer"
+description: "Jay Cooney, software engineer"
 ---
 
-I'm Jay, a lead software engineer with more than 15 years of experience building
+I'm Jay, a software engineer with more than 15 years of experience building
 backend systems in Go, Java and AWS. I've worked across the public sector,
 fintech and energy, mostly on services where correctness matters: billing,
 reconciliation and identity checks. I like staying hands-on while leading teams,
@@ -20,7 +20,7 @@ engineering.
 
 ## Experience
 
-**Tech Lead (Go / AWS), EV charging platform**, 2022 to now
+**Tech Lead (Go / AWS), EV charging platform**, 2022 to 2026
 : Backend services for charging, billing, authorisation and financial
   reconciliation. Scaled core services through a 10× increase in transaction
   volume while holding 99.99% availability.
@@ -36,8 +36,9 @@ engineering.
   over PrivateLink.
 
 **Lead Backend Consultant, government background-checking service**, 2019 to 2020
-: Led development and production support of a large regulated platform during
-  its move from an external consultancy to an in-house team.
+: Led backend development on a large, regulated government platform as it
+  moved to the cloud, keeping live services stable and secure through the
+  migration.
 
 **Software Development Team Lead, regtech scale-up**, 2015 to 2019
 : Started as a senior backend engineer, then led a cross-functional team of

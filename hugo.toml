@@ -12,8 +12,8 @@ style = "github-dark"
 
 [params]
   author = "Jay Cooney"
-  info = "Lead software engineer: Go, AWS, distributed systems"
-  description = "Jay Cooney, lead software engineer"
+  info = "Software engineer: backend, cloud, distributed systems"
+  description = "Jay Cooney, software engineer"
   keywords = "blog,developer,personal,resume,cv"
 
   faviconSVG = "/img/favicon.svg"
