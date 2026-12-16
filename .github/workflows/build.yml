@@ -2,11 +2,16 @@ name: Build
 
 # Runs the same build.sh that Cloudflare uses, so a Renovate bump to a pinned
 # tool version in build.sh is tested exactly as it will be deployed.
+#
+# Renovate branches are checked through their pull request only (Renovate opens
+# the PR straight away), so each update gets one Build check, and adding or
+# removing the output-change-intended label re-runs it.
 on:
   push:
-    branches: [main, "renovate/**"]
+    branches: [main]
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened, labeled, unlabeled]
 
 permissions:
   contents: read
@@ -31,6 +36,8 @@ jobs:
 
       # Dependency-update branches only: build main with its own pinned
       # toolchain, then fail if the branch renders anything differently.
+      # With the output-change-intended label on the PR, a difference is
+      # still reported in the log but no longer fails the check.
       - name: Check out main to compare against
         if: startsWith(github.head_ref || github.ref_name, 'renovate/')
         uses: actions/checkout@v7
@@ -41,6 +48,7 @@ jobs:
 
       - name: Compare rendered output with main
         if: startsWith(github.head_ref || github.ref_name, 'renovate/')
+        continue-on-error: ${{ contains(github.event.pull_request.labels.*.name, 'output-change-intended') }}
         run: |
           mv public "$RUNNER_TEMP/head-public"
           # build.sh installs tools into ~/.local and refuses to overwrite them
