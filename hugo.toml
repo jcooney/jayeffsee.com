@@ -38,10 +38,6 @@ style = "github-dark"
   name = "About"
   weight = 1
   url = "about/"
-[[menu.main]]
-  name = "Slides"
-  weight = 2
-  url = "slides/"
 
 # Social links
 [[params.social]]
