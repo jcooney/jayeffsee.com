@@ -12,8 +12,8 @@ style = "github-dark"
 
 [params]
   author = "Jay Cooney"
-  info = "Software Engineer"
-  description = "Dev site for Jay Cooney"
+  info = "Software engineer: backend, cloud, distributed systems"
+  description = "Jay Cooney, software engineer"
   keywords = "blog,developer,personal,resume,cv"
 
   faviconSVG = "/img/favicon.svg"
@@ -32,6 +32,12 @@ style = "github-dark"
   series = "series"
   tag = "tags"
   author = "authors"
+
+# Menu
+[[menu.main]]
+  name = "About"
+  weight = 1
+  url = "about/"
 
 # Social links
 [[params.social]]
