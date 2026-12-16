@@ -45,18 +45,6 @@
       ],
       "depNameTemplate": "go",
       "datasourceTemplate": "golang-version"
-    },
-    {
-      "description": "Node.js version pinned in build.sh",
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/(^|/)build\\.sh$/"
-      ],
-      "matchStrings": [
-        "\\bNODE_VERSION=(?<currentValue>[0-9][^\\s]*)"
-      ],
-      "depNameTemplate": "node",
-      "datasourceTemplate": "node-version"
     }
   ],
   "packageRules": [

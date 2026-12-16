@@ -44,6 +44,6 @@ jobs:
         run: |
           mv public "$RUNNER_TEMP/head-public"
           # build.sh installs tools into ~/.local and refuses to overwrite them
-          rm -rf "$HOME/.local/dart-sass" "$HOME/.local/go" "$HOME/.local/hugo" "$HOME"/.local/node-v*
+          rm -rf "$HOME/.local/dart-sass" "$HOME/.local/go" "$HOME/.local/hugo"
           (cd base && bash build.sh)
           bash utils/compare-output.sh base/public "$RUNNER_TEMP/head-public"
