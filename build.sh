@@ -9,7 +9,7 @@ main() {
 
   DART_SASS_VERSION=1.109.0
   GO_VERSION=1.27.5
-  HUGO_VERSION=0.172.4
+  HUGO_VERSION=0.173.0
 
   export TZ=Europe/London
 
