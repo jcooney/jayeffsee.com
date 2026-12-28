@@ -15,9 +15,9 @@ style = "github-dark"
 
 [params]
   author = "Jay Cooney"
-  info = "Lead software engineer: Go, AWS and distributed systems"
-  description = "Jay Cooney, lead software engineer: Go, AWS and distributed systems"
-  keywords = "Jay Cooney,software engineer,tech lead,Go,Golang,AWS,distributed systems,cv"
+  info = "Lead software engineer: Go, Java, AWS and distributed systems"
+  description = "Jay Cooney, lead software engineer: Go, Java, AWS and distributed systems"
+  keywords = "Jay Cooney,software engineer,tech lead,Go,Golang,Java,Spring Boot,AWS,distributed systems,cv"
 
   faviconSVG = "/img/favicon.svg"
   touchicon = "/img/apple-touch-icon.png"

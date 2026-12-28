@@ -34,7 +34,7 @@ out how AI-assisted tooling fits into everyday engineering.
 
 *2020 to 2022 · Personal development*
 
-- Turned proofs of concept into production Java and Spring Boot services on
+- Turned proofs of concept into production Java 17 and Spring Boot services on
   Kubernetes, as part of a move from legacy systems to microservices.
 - Built a migration tool that moved analyst-generated legacy data into the new
   domain model.
@@ -78,7 +78,7 @@ out how AI-assisted tooling fits into everyday engineering.
 
 ## Skills
 
-- **Languages:** Go, Java, SQL, TypeScript
+- **Languages:** Go, Java (Spring Boot), SQL, TypeScript
 - **Cloud and infrastructure:** AWS (ECS, Lambda, PrivateLink), Terraform,
   Docker, Kubernetes, GitHub Actions
 - **Architecture:** Event-driven systems, CQRS, event sourcing, transactional

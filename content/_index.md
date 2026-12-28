@@ -1,5 +1,5 @@
 ---
-description: "Jay Cooney, lead software engineer: Go, AWS and distributed systems"
+description: "Jay Cooney, lead software engineer: Go, Java, AWS and distributed systems"
 ---
 
 I build backend systems where correctness matters: billing, payments,
