@@ -11,6 +11,13 @@ out how AI-assisted tooling fits into everyday engineering.
 
 ## Experience
 
+### Senior Consultant, YLD
+
+*2026 to present · Fintech*
+
+- Working with a fintech startup on a stack of Go, Kubernetes, Kafka, Flux and
+  YugabyteDB.
+
 ### Tech Lead (Go / AWS), Pod Point
 
 *2022 to 2026 · EV charging platform*
@@ -80,10 +87,10 @@ out how AI-assisted tooling fits into everyday engineering.
 
 - **Languages:** Go, Java (Spring Boot), SQL, TypeScript
 - **Cloud and infrastructure:** AWS (ECS, Lambda, PrivateLink), Terraform,
-  Docker, Kubernetes, GitHub Actions
+  Docker, Kubernetes, Flux, GitHub Actions
 - **Architecture:** Event-driven systems, CQRS, event sourcing, transactional
-  outbox, REST APIs
-- **Data:** PostgreSQL, data migration
+  outbox, Kafka, REST APIs
+- **Data:** PostgreSQL, YugabyteDB, data migration
 - **Payments:** Stripe, idempotency, financial reconciliation
 - **Reliability:** SLOs, observability, incident response
 - **AI-assisted engineering:** Claude Code and agentic workflows for
