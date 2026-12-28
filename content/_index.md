@@ -9,7 +9,9 @@ working with a fintech startup. Before that I was tech lead for Pod Point's EV
 charging platform, where I scaled core services through a 10× increase in
 transaction volume while holding 99.99% availability.
 
-I'm available for Go and backend contract work through
-[Four Branches](https://fourbranches.dev/), my consultancy.
+From February 2027, I'm available for lead or senior backend contracts in Go or
+Java through [Four Branches](https://fourbranches.dev/), my consultancy. I work
+remotely in the UK, with occasional office visits. Email me at
+[jay@fourbranches.dev](mailto:jay@fourbranches.dev).
 
 [Experience and skills →](/experience/)
