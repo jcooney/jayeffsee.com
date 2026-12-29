@@ -9,7 +9,7 @@ working with a fintech startup. Before that I was tech lead for Pod Point's EV
 charging platform, where I scaled core services through a 10× increase in
 transaction volume while holding 99.99% availability.
 
-I'm available for Go and backend contract work through
+I'm available for Go, Java and backend contract work through
 [Four Branches](https://fourbranches.dev/), my consultancy.
 
 [Experience and skills →](/experience/)
