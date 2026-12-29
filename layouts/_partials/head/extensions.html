@@ -2,3 +2,38 @@
   You can add further theme extensions or customizations here if they should
   appear in <head>.
 */}}
+
+{{/*
+  schema.org data tying this site, GitHub, LinkedIn and Four Branches to one
+  person. Everything here must also be in the visible text, so update it when
+  the current role in content/_index.md or content/experience.md changes.
+  Other sites refer to the "#jay" id, so keep it stable.
+*/}}
+{{ if .IsHome }}
+{{ $sameAs := slice }}
+{{ range sort site.Params.social "weight" }}
+  {{ if hasPrefix .url "https://" }}{{ $sameAs = $sameAs | append .url }}{{ end }}
+{{ end }}
+{{ $person := dict
+  "@type" "Person"
+  "@id" (printf "%s#jay" .Permalink)
+  "name" site.Params.author
+  "url" .Permalink
+  "jobTitle" (index (split site.Params.info ":") 0)
+  "description" site.Params.description
+  "knowsAbout" (slice "Go" "Java" "AWS" "Distributed systems" "Payments" "Billing" "Financial reconciliation")
+  "worksFor" (slice
+    (dict "@type" "Organization" "name" "YLD")
+    (dict "@type" "Organization" "name" "Four Branches" "url" "https://fourbranches.dev/")
+  )
+  "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "University of Abertay Dundee")
+  "sameAs" $sameAs
+}}
+{{ $page := dict
+  "@context" "https://schema.org"
+  "@type" "ProfilePage"
+  "url" .Permalink
+  "mainEntity" $person
+}}
+<script type="application/ld+json">{{ $page | jsonify | safeJS }}</script>
+{{ end }}
