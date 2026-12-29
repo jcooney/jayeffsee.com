@@ -33,18 +33,6 @@
       ],
       "depNameTemplate": "sass/dart-sass",
       "datasourceTemplate": "github-releases"
-    },
-    {
-      "description": "Go version pinned in build.sh",
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/(^|/)build\\.sh$/"
-      ],
-      "matchStrings": [
-        "\\bGO_VERSION=(?<currentValue>[0-9][^\\s]*)"
-      ],
-      "depNameTemplate": "go",
-      "datasourceTemplate": "golang-version"
     }
   ],
   "packageRules": [

@@ -8,7 +8,6 @@
 main() {
 
   DART_SASS_VERSION=1.109.0
-  GO_VERSION=1.27.5
   HUGO_VERSION=0.173.2
 
   export TZ=Europe/London
@@ -19,13 +18,6 @@ main() {
   tar -C "${HOME}/.local" -xf "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
   rm "dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
   export PATH="${HOME}/.local/dart-sass:${PATH}"
-
-  # Install Go
-  echo "Installing Go ${GO_VERSION}..."
-  curl -fsSL --retry 3 --retry-all-errors -O "https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz"
-  tar -C "${HOME}/.local" -xf "go${GO_VERSION}.linux-amd64.tar.gz"
-  rm "go${GO_VERSION}.linux-amd64.tar.gz"
-  export PATH="${HOME}/.local/go/bin:${PATH}"
 
   # Install Hugo
   echo "Installing Hugo ${HUGO_VERSION}..."
@@ -38,7 +30,6 @@ main() {
   # Verify installations
   echo "Verifying installations..."
   echo Dart Sass: "$(sass --version)"
-  echo Go: "$(go version)"
   echo Hugo: "$(hugo version)"
 
   # Configure Git
