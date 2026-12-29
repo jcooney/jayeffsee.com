@@ -16,6 +16,12 @@ on:
 permissions:
   contents: read
 
+# Only the newest run per branch continues, so label changes and quick
+# successive pushes don't leave outdated runs going.
+concurrency:
+  group: build-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
