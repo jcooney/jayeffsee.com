@@ -17,6 +17,8 @@ out how AI-assisted tooling fits into everyday engineering.
 
 - Working with a fintech startup on a stack of Go, Kubernetes, Kafka, Flux and
   YugabyteDB.
+- Adding OAuth to the client's platform, including JWT decoding, permission
+  checks and permission provisioning through its internal IAM service.
 
 ### Tech Lead (Go / AWS), Pod Point
 
@@ -34,6 +36,7 @@ out how AI-assisted tooling fits into everyday engineering.
   backend.
 - Built shared service templates and AI-assisted development workflows that
   sped up delivery, code review and test coverage across the Go services.
+- Wrote a Model Context Protocol (MCP) server secured with OAuth.
 - Mentored engineers across several teams through design reviews and pair
   programming.
 
@@ -85,16 +88,19 @@ out how AI-assisted tooling fits into everyday engineering.
 
 ## Skills
 
-- **Languages:** Go, Java (Spring Boot), SQL, TypeScript
-- **Cloud and infrastructure:** AWS (ECS, Lambda, PrivateLink), Terraform,
-  Docker, Kubernetes, Flux, GitHub Actions
+- **Languages:** Go, Java (Spring Boot), SQL, TypeScript, Python (working
+  knowledge)
+- **Cloud and infrastructure:** AWS (ECS, Lambda, SNS, SQS, EventBridge, Glue,
+  PrivateLink), Terraform, Docker, Kubernetes, Flux, GitHub Actions
 - **Architecture:** Event-driven systems, CQRS, event sourcing, transactional
   outbox, Kafka, REST APIs
+- **Identity and access:** OAuth, JWT, permission models, IAM integration,
+  mutual TLS
 - **Data:** PostgreSQL, YugabyteDB, data migration
 - **Payments:** Stripe, idempotency, financial reconciliation
 - **Reliability:** SLOs, observability, incident response
 - **AI-assisted engineering:** Claude Code and agentic workflows for
-  prototyping, refactoring and review
+  prototyping, refactoring and review; MCP servers
 - **Leadership:** Technical direction, design reviews, mentoring, hiring
 
 ## Education
