@@ -8,7 +8,7 @@
 main() {
 
   DART_SASS_VERSION=2.3.0
-  HUGO_VERSION=0.173.2
+  HUGO_VERSION=0.174.0
 
   export TZ=Europe/London
 
